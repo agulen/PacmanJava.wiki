@@ -2,7 +2,7 @@ Welcome to the Pacman Java lesson plan! I hope you find this repository useful f
 
 ### Goal: Render Pacman at the top-left coordinate of the screen
 
-**Steps to accomplish that:**
+**Steps**
 - Create a `Pacman` class. It should contain:
     - Member Variables
         - An integer for a x-coordinate
