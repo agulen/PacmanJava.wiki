@@ -1,4 +1,4 @@
-Welcome to the Pacman Java lesson plan! I hope you find this repository useful for learning and experimenting with code. Before getting started with coding, you will need to set up a proper Java development environment. To do that, you will need to download and install the latest [Java Development Kit](https://www.oracle.com/java/technologies/javase-downloads.html) and a Java IDE. Java SE 14 was used when this was written. For the IDE, I would recommend [Eclipse](https://www.eclipse.org/downloads/). 
+Welcome to the Pacman Java lesson plan! I hope you find this repository useful for learning and and creating a fun & visually rewarding project. Before getting started with coding, you will need to set up a proper Java development environment. To do that, you will need to download and install the latest [Java Development Kit](https://www.oracle.com/java/technologies/javase-downloads.html) and a Java IDE. Java SE 14 was used when this was written. For the IDE, I would recommend [Eclipse](https://www.eclipse.org/downloads/). 
 
 ### Goal: Render Pacman at the top-left coordinate of the screen
 
