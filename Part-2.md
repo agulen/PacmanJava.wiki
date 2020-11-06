@@ -1,4 +1,4 @@
--Player should be able to change Pacman's direction through keyboard input with arrow keys
+**Goal: Player should be able to change Pacman's direction through keyboard input with arrow keys**
 * use key listener on keyboard
 * use a java enum
 * add a direction property to Pacman class
