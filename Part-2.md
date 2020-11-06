@@ -12,5 +12,5 @@
 
 **You are given:**
 - Some of the `KeyListener` code, referenced above
-- The `initializeAutoPaint()` function, which will constantly draw images to the screen. This will be the main driver behind showing changes in Pacman's position and direction
+- The `initializeAutoPaint()` function, which will set up the process to constantly draw images to the screen. Once this function is called, the `paint()` is going to be called numerous times per second. 
 - Images from the [`img`](https://github.com/agulen/PacmanJava/tree/part2_start/img) folder
