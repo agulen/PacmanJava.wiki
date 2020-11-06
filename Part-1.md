@@ -14,5 +14,5 @@ Welcome to the Pacman Java lesson plan! I hope you find this repository useful f
         - A `draw` function to draw Pacman to the screen. What paramater will that function need to draw something to the screen?
 
 **You are given:**
-- A `Game` class, which will render a window to the screen for you. Read through the comments to understand how the code works. Try running the program before writing any code to see the window appear.
-- A folder of images, which has an image of Pacman to display
+- The [`Game`](https://github.com/agulen/PacmanJava/blob/part1_start/src/Game.java) class, which will render a window to the screen for you. Read through the comments to understand how the code works. Try running the program before writing any code to see the window appear.
+- The [`img`](https://github.com/agulen/PacmanJava/tree/part1_start/img) folder, which holds all of the necessary images for the project. Use `pacman.jpg` to render Pacman for this part. 
