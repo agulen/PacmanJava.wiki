@@ -1,4 +1,4 @@
-**Goal: Pacman should move by updating x,y coordinates. Pacman should change directions based on input. **
+**Goal: Pacman should move by updating x,y coordinates. Pacman should change directions based on input.**
 
 * Pacman should move when the game starts
 * update pacman's coordinates according to direction
