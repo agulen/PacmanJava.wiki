@@ -1,6 +1,7 @@
 **Goal: Pacman should be able to move by updating its x,y coordinates. Pacman should change directions based on keyboard input.**
 
 **Steps**
+
 Add a `updateCoordinates()` function within the `Pacman` class. This should be called from the `draw()` function within `Game` so that it is executed many times per second.
  * Java's coordinate system starts at the top-left of the window, which is (0,0). It increases as you go right in the x direction and increases as you go down in the y direction. Since we initialized our window to be 500 by 500, the bottom-right corner of the window is (500,500). Based on this knowledge, update the x,y coordinates of Pacman depending on the direction it is facing! You can update Pacman's position by one pixel on each call to `updateCoordinates()`.
  * Ensure you handle the cases where Pacman runs into the boundaries of our Java window. The key coordinate boundaries for these are:
