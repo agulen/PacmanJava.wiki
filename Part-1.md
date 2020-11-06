@@ -7,11 +7,11 @@ Welcome to the Pacman Java lesson plan! I hope you find this repository useful f
     - Member Variables
         - An integer for a x-coordinate
         - An integer for a y-coordinate
-        - An ImageIcon for a Pacman image
+        - An Image for a Pacman image
     - Functions
-        - A constructor to initialize the member variables
-        - Getter and setter for each member variable
-        - A `draw` function to draw Pacman to the screen. What paramater will that function need to draw something to the screen?
+        - A Pacman constructor to initialize the 3 member variables. In order to load the Pacman image properly, you can load in an image from a file path using `new ImageIcon(<file path here>).getImage()`. If you store the images in an `img` folder, then the file path to pass into the ImageIcon constructor would be `img/pacman.jpg`
+        - Getter for each member variable
+        - A `public void draw()` function to draw Pacman to the screen. You can pass in the `graphics` object from `Game's` `paint()` function to draw the Pacman image to the screen. Utilize the `graphics.drawImage()` function too!
 
 **You are given:**
 - The [`Game`](https://github.com/agulen/PacmanJava/blob/part1_start/src/Game.java) class, which will render a window to the screen for you. Read through the comments to understand how the code works. Try running the program before writing any code to see the window appear.
